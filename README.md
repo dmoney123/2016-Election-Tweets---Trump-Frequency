@@ -1,2 +1,3 @@
-# 2016-Election-Tweets---Trump-Frequency
-Data Science Project on the frequency of Trump mentions by bots during the 2016 presidential election
+The issue is that different accounts are reposting the same tweets multiple times, resulting in duplicate tweets. 
+To fix, I cleaned the data to remove retweets.
+The results are roughly 11% (duplicate) to 15% (duplicates removed)
